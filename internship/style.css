@@ -1,0 +1,106 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+nav{
+    background-color: black;
+    color: white;
+    padding: 20px;
+    position: fixed;
+    
+    width: 100%;
+
+}
+
+li,ul,h1{
+    display: inline;
+}
+
+li{
+    color: red;
+    padding: 10px;
+}
+li:hover{
+    color: white;
+    cursor: pointer;
+}
+ul{
+    margin-left: 70%;
+}
+
+input{
+    width: 60%;
+    padding: 15px;
+    
+}
+input:hover{
+    color: tomato;
+}
+
+.searchbar{
+    padding: 15px;
+    text-align: center;
+}
+
+h1:hover{
+    color: tomato;
+    cursor: text;
+}
+
+body{
+    background-color: gray;
+}
+
+.box{
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    width: 250px;
+    height: 420px;
+    padding: 15px ;
+    margin-left: 10%;
+    border: 2px solid black;
+    text-align: center;
+    
+}
+
+.box img{
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+}
+
+.box h1{
+    
+    height: 60px;
+    margin: 10px 0;
+}
+
+.all{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap; }
+
+.box:hover{
+    background-color: powderblue;
+    color: orange;
+    cursor: pointer;
+}
+
+.about{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding : 5%;
+}
+
+.a{
+    background-color: antiquewhite;
+    color: coral;
+    text-align: center;
+    padding-bottom: 10%;
+}
+.a:hover{
+    color:black;
+}
